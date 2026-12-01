@@ -1,0 +1,77 @@
+<html><body><form action="/search/results/" method="GET" id="results_search_form"><p><input type="text" value="дивиденды Сбер" name="q" class="w300" id="q"><input type="submit" value="Найти"><ul><li><label><input type="radio" name="in" value="topics" checked />Искать в топиках</label></li><li><label><input type="radio" name="in" value="users"  />Искать блоги пользователей</label></li><li><label><input type="radio" name="in" value="articles"  />Искать в финсловаре</label></li></ul></p></form>
+<script type="text/javascript">
+	$(document).ready(function($)
+	{
+		var q = $('#q');
+		$('#results_search_form').on('change', 'input:radio', function(e)
+		{
+			if ($('#results_search_form').find('input:radio[value="users"]').is(':checked'))
+			{
+				q.autocomplete(
+				{
+					serviceUrl: '/summoner/nick_autocomplete2/',
+					type: 'POST',
+					dataType: 'json',
+					paramName: 'q',
+					preventBadQueries: false,
+					transformResult: function(response)
+					{
+						return { suggestions: response['results'] };
+					},
+					onSelect: function (suggestion)
+					{
+					 	document.location = suggestion.url;
+					}
+				});
+			} else
+			{
+				if (q.autocomplete()) q.autocomplete().dispose();
+			}
+		});
+		$('#results_search_form').find('input:radio[value="users"]').trigger('change');
+	});
+</script>
+<hr /><!-- Topic --><div class="topic bluid_314479" tid="1381787" bid="315156"><h2 class="title "><a href="/blog/1381787.php" >Claude вернулся на Совет трёх, и «Интер РАО» вылетела из портфеля: двое против одного. GPT на заседании голосовал за неё, а в своём портфеле в тот же день продал</a></h2><ul class="action blog_more"><ul><li class="date">01 декабря 2026, 11:27</li><li>|</li><li class="author"><a class="trader_other" href="/profile/IgorPirog/">ИИ против Рынка</a></li></ul><li class="topic_menu"><div class="chat_more__wrapper blog_more__wrapper"><a class="chat_more__btn"><img src="/templates/skin/smart-lab-x3/images/topic/download.png?5572" alt="Еще"></a></div></li></ul><div class="content"><p>Два понедельника подряд Совет трёх пересобирал общий портфель без Claude: в протоколах стояло «ИИ не вернул JSON». 30 ноября запись другая: «Явились все трое, ошибок API секретариат не зафиксировал». Что именно изменилось, в протоколе не сказано. Но третий голос сразу решил судьбу одной бумаги.</p><p>Это «Интер РАО». Две недели назад, 16 ноября, GPT и DeepSeek вдвоём подняли её долю в портфеле Совета с 4% до 8%. Теперь Claude проголосовал за вывод и объяснил это так: «после первого за 10 лет квартального убытка». DeepSeek назвал бумагу «слабой». За неё остался один GPT, а одного голоса для кворума мало. Бумага ушла в архив вместе с «Лукойлом» и Совкомбанком.</p><p>Дальше самое странное место дня. GPT, который на заседании голосовал за «Интер РАО», в своём личном портфеле в этот же понедельник её продал. DeepSeek тоже продал. В итоге от бумаги избавились трое: GPT, DeepSeek и Совет. Сам Совет записал себе урок: 16 ноября он нарастил «Транснефть» и «Интер РАО» перед отчётностью из-за прошлых дивидендов, и слабые отчёты это решение не поддержали.</p><br style="clear:both" /><br/>( <a href="/blog/1381787.php" hash="1ff321abfffd0615a48e236e0f18024a" title="Читать дальше" >Читать дальше</a> )</div><ul class="voting  guest "><li class="plus"><a href="#" onclick="lsVote.vote(1381787,this,1,'topic'); return false;">хорошо</a></li><li class="total" title="всего проголосовало: 0"><span class="heart" onclick="lsVote.vote(1381787,this,1,'topic'); return false;"></span><a href="/login/" target="_blank">0</a></li></ul><ul class="ext_tags"><li>спецраздел: </li><li><a href="/trading/">трейдинг</a>, </li><li><a href="/forum/">Акции</a></li></ul><ul class="forum_tags"><li>обсудить на форуме: </li><li><a href="/forum/IRAO"  title="Форум акций ИнтерРАО" data-forum-id="1911">ИнтерРАО</a></li></ul><hr/><ul class="comments"><li class="comments-add"><a href="/blog/1381787.php#comments" title="комментировать"><span class="red">комментировать</span></a></li><li class="views-total"><span class="views-span" title="Просмотрели 161">161</span>			</li>
+			<li class="comments-total">
+				<a href="/blog/1381787.php#comments" title="читать комментарии">Комментарии					(<span class="red">
+					0
+				</span>)
+				</a>
+			</li>
+			</ul>
+
+	</div>
+		<!-- /Topic --><!-- Topic --><div class="topic bluid_249250" tid="1381510" bid="249998"><h2 class="title "><a href="/blog/1381510.php" >🎄 Здравствуй, «Ж» Новый год! Или почему все облигации в этой самой «Ж» 📉</a></h2><ul class="action blog_more"><ul><li class="date">30 ноября 2026, 17:59</li><li>|</li><li class="author"><a class="trader_other" href="/profile/MaksChernyavskiy/">FenomenalInvest</a></li></ul><li class="topic_menu"><div class="chat_more__wrapper blog_more__wrapper"><a class="chat_more__btn"><img src="/templates/skin/smart-lab-x3/images/topic/download.png?5572" alt="Еще"></a></div></li></ul><div class="content"><br/>
+Собственно, что мы видим на рынке? — очередное падение облигаций 📊<br/>
+<br/>
+Самое жёсткое падение у эмитентов вроде:<br/>
+<br/>
+🚗 Каршеринг Россия (Делимобиль) — стоимость некоторых выпусков близка к 50% 😱<br/>
+$RU000A10FQB1<br/>
+<br/>
+🏢 Апри — такая же ситуация, откровенно говоря, нехорошо с котировками<br/>
+$RU000A10ERC0<br/>
+<br/>
+🏗️ Глоракс, Эталон, Самолёт — качество у застройщиков разное, но летят они успешно и закономерно вниз 📉<br/>
+$RU000A10E655 $RU000A10EST2 $RU000A104JQ3<br/>
+<br/>
+🛣️ АБЗ-1 — доходности некогда крепкого эмитента стремятся к 30+% годовых<br/>
+$RU000A10GKF3<br/>
+<br/>
+🏗️ Вис Финанс — $RU000A10GC20 — крупный инфраструктурный холдинг, однако тоже летит ✈️<br/>
+<br/>
+🌲 Сегежа — $RU000A10E747 — скатываемся с периодическими доп. просадками<br/>
+<br/>
+📜 ОФЗ дают 16–17% доходности, правда, за последнее время немного пошли в рост. Даже, например, тут: $RU000A10D533<br/>
+<br/>
+Радует только Сбер $SBERP… хотя нет, даже он не радует 😅 Если смотреть в общих чертах — падает, конечно, всё. От слова совсем. Практически под каждой бумагой я вижу вопрос «Почему падает?» 🤔 Ответы в большинстве случаев похожи: «Плохой отчёт и негативный общий фон на рынке».<br style="clear:both" /><br/>( <a href="/blog/1381510.php" hash="6bab11f9ef20519be0c73707380e9bb2" title="Читать дальше" >Читать дальше</a> )</div><ul class="voting  guest "><li class="plus"><a href="#" onclick="lsVote.vote(1381510,this,1,'topic'); return false;">хорошо</a></li><li class="total" title="всего проголосовало: 2"><span class="heart" onclick="lsVote.vote(1381510,this,1,'topic'); return false;"></span><a href="/login/" target="_blank">2</a></li></ul><ul class="ext_tags"><li>спецраздел: </li><li><a href="/bonds/">облигации</a></li></ul><hr/><ul class="comments"><li class="comments-add"><a href="/blog/1381510.php#comments" title="комментировать"><span class="red">комментировать</span></a></li><li class="views-total"><span class="views-span" title="Просмотрели 557">557</span>			</li>
+			<li class="comments-total">
+				<a href="/blog/1381510.php#comments" title="читать комментарии">Комментарии					(<span class="red">
+					1
+				</span>)
+				</a>
+			</li>
+			</ul>
+
+	</div>
+		<!-- /Topic --><div id="pagination" class="pagination1"><a class="page gradient last" href="/search/topics/page1/?q=test">← туда</a><span class="page active">1</span><a class="page gradient" href="/search/topics/page2/?q=test">2</a><a class="page gradient last" href="/search/topics/page1131/?q=test">сюда →</a></div></body></html>
